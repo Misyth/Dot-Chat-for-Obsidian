@@ -1,9 +1,9 @@
 {
-  "id": "chat-notes",
-  "name": "Chat Notes",
+  "id": "dot-chat-notes",
+  "name": "Dot Chat Notes",
   "version": "1.0.0",
   "minAppVersion": "1.4.0",
-  "description": "A new kind of note that works like a chat: messages are appended at the bottom and the view stays scrolled there.",
+  "description": "A kind of note (a .chat file) that works like a chat: messages are appended at the bottom and the view stays scrolled there.",
   "author": "sìthiche",
   "isDesktopOnly": false
 }
